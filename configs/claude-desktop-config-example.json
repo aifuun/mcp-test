@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "simple-server": {
+      "command": "node",
+      "args": [
+        "/Users/woo/dev/mcp-test/dist/servers/simple-server.js"
+      ],
+      "description": "Simple MCP learning server"
+    }
+  }
+}
